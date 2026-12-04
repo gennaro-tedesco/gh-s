@@ -107,3 +107,4 @@ See also the complete family of extensions
 
 - [gh-i](https://github.com/gennaro-tedesco/gh-i) to search for github issues with interactive prompt
 - [gh-f](https://github.com/gennaro-tedesco/gh-f) to snap around your git worfklow with `fzf`
+- [gh-radar](https://github.com/gennaro-tedesco/gh-radar) your github activity on the radar
